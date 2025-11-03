@@ -24,10 +24,11 @@ public class MainActivity extends AppCompatActivity {
         recyclerView.setLayoutManager(new LinearLayoutManager(this));
 
         personList = new ArrayList<>();
-        personList.add(new Person(R.drawable.ic_people, "Nguyễn Anh Tuấn", "Sinh viên UTE"));
-        personList.add(new Person(R.drawable.ic_people, "Trần Thị Minh", "Designer"));
-        personList.add(new Person(R.drawable.ic_people, "Phạm Văn Long", "Developer"));
-        personList.add(new Person(R.drawable.ic_people, "Lê Thị Hồng", "Tester"));
+        personList.add(new Person(R.drawable.ic_people, "Thái Thanh Tú", "Sinh viên UTE"));
+        personList.add(new Person(R.drawable.ic_people, "Trương Đức Huy", "Designer"));
+        personList.add(new Person(R.drawable.ic_people, "Nguyễn Văn Hoàng", "Developer"));
+        personList.add(new Person(R.drawable.ic_people, "Lê Thị Lan", "Tester"));
+        personList.add(new Person(R.drawable.ic_people, "Nguyễn Ngọc Tuấn", "Tester"));
 
         adapter = new PersonAdapter(this, personList);
         recyclerView.setAdapter(adapter);
